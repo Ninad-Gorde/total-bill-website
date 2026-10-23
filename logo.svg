@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="160 192 192 190"
+     width="512"
+     height="512">
+
+  <!-- Basket body -->
+  <path
+    d="M176 256
+       L190 330
+       C192 342 206 352 218 352
+       L294 352
+       C306 352 320 342 322 330
+       L336 256 Z"
+    fill="none"
+    stroke="#2C3E50"
+    stroke-width="6"
+    stroke-linejoin="round"/>
+
+  <!-- Basket handle -->
+  <path
+    d="M210 256
+       C210 190 302 190 302 256"
+    fill="none"
+    stroke="#2C3E50"
+    stroke-width="6"
+    stroke-linecap="round"/>
+
+  <!-- Basket rim -->
+  <rect
+    x="170"
+    y="250"
+    width="172"
+    height="14"
+    rx="7"
+    fill="#2C3E50"/>
+
+  <!-- Heart -->
+  <path
+    d="M256 322
+       C246 312 226 300 226 284
+       C226 274 234 266 244 266
+       C251 266 256 272 256 272
+       C256 272 261 266 268 266
+       C278 266 286 274 286 284
+       C286 300 266 312 256 322 Z"
+    fill="#C0392B"/>
+
+  <!-- Orange item -->
+  <circle
+    cx="216"
+    cy="252"
+    r="11"
+    fill="#E67E22"
+    opacity="0.8"/>
+
+  <!-- Green item -->
+  <circle
+    cx="290"
+    cy="248"
+    r="10"
+    fill="#27AE60"
+    opacity="0.8"/>
+
+  <!-- Blue item -->
+  <rect
+    x="246"
+    y="238"
+    width="16"
+    height="14"
+    rx="3"
+    fill="#3498DB"
+    opacity="0.7"/>
+
+</svg>

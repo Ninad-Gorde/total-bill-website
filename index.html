@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Total Bill — A simple, offline-first POS and inventory app for businesses. Manage billing, stock, customers and reports from your phone.">
+    <meta name="keywords"
+        content="kirana store app, POS app India, inventory management, billing app, offline POS, grocery store software">
+    <meta name="author" content="hardikkanajariya.in">
+    <meta name="theme-color" content="#6C3CE1">
+    <meta property="og:title" content="Total Bill | POS & Inventory for Small Businesses">
+    <meta property="og:description"
+        content="Offline-first POS & inventory for small businesses with flexible monthly and annual plans.">
+    <meta property="og:type" content="website">
+    <title>Total Bill | POS & Inventory for Businesses</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+               <img src="logo.svg" alt="Total Bill Logo" class="logo-icon">
+                <span class="logo-text">Total Bill</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#downloads" class="nav-cta">Get App</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <!-- Geometric SVG shapes -->
+            <svg class="hero-shapes" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg"
+                preserveAspectRatio="xMidYMid slice">
+                <!-- Large circle top-right -->
+                <circle cx="1200" cy="120" r="300" stroke="#6C3CE1" stroke-opacity="0.08" stroke-width="1.5" />
+                <circle cx="1200" cy="120" r="200" stroke="#6C3CE1" stroke-opacity="0.05" stroke-width="1" />
+                <!-- Small circle bottom-left -->
+                <circle cx="100" cy="700" r="180" stroke="#F59E0B" stroke-opacity="0.08" stroke-width="1.5" />
+                <!-- Dotted circle mid-right -->
+                <circle cx="1350" cy="550" r="100" stroke="#8B5CF6" stroke-opacity="0.1" stroke-width="1"
+                    stroke-dasharray="6 6" />
+                <!-- Floating squares -->
+                <rect x="150" y="200" width="60" height="60" rx="12" stroke="#6C3CE1" stroke-opacity="0.07"
+                    stroke-width="1.5" transform="rotate(15 180 230)" />
+                <rect x="1100" y="650" width="45" height="45" rx="10" stroke="#F59E0B" stroke-opacity="0.08"
+                    stroke-width="1.5" transform="rotate(-20 1122 672)" />
+                <!-- Triangle accent -->
+                <polygon points="320,80 360,150 280,150" stroke="#8B5CF6" stroke-opacity="0.07" stroke-width="1.5"
+                    fill="none" />
+                <!-- Cross/plus marks -->
+                <g stroke="#6C3CE1" stroke-opacity="0.1" stroke-width="1.5">
+                    <line x1="900" y1="100" x2="900" y2="130" />
+                    <line x1="885" y1="115" x2="915" y2="115" />
+                </g>
+                <g stroke="#F59E0B" stroke-opacity="0.1" stroke-width="1.5">
+                    <line x1="200" y1="500" x2="200" y2="530" />
+                    <line x1="185" y1="515" x2="215" y2="515" />
+                </g>
+                <!-- Dots cluster -->
+                <circle cx="1300" cy="300" r="3" fill="#6C3CE1" fill-opacity="0.1" />
+                <circle cx="1320" cy="310" r="3" fill="#6C3CE1" fill-opacity="0.08" />
+                <circle cx="1310" cy="290" r="2" fill="#8B5CF6" fill-opacity="0.1" />
+                <circle cx="80" cy="400" r="3" fill="#F59E0B" fill-opacity="0.1" />
+                <circle cx="95" cy="385" r="2" fill="#F59E0B" fill-opacity="0.08" />
+                <!-- Gradient blob accent (soft) -->
+                <defs>
+                    <radialGradient id="blob1" cx="0.5" cy="0.5" r="0.5">
+                        <stop offset="0%" stop-color="#6C3CE1" stop-opacity="0.06" />
+                        <stop offset="100%" stop-color="#6C3CE1" stop-opacity="0" />
+                    </radialGradient>
+                    <radialGradient id="blob2" cx="0.5" cy="0.5" r="0.5">
+                        <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.04" />
+                        <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+                    </radialGradient>
+                </defs>
+                <circle cx="1100" cy="200" r="250" fill="url(#blob1)" />
+                <circle cx="200" cy="650" r="200" fill="url(#blob2)" />
+            </svg>
+        </div>
+        <div class="container hero-content hero-two-col">
+            <div class="hero-text">
+                <div class="hero-badge" data-animate="fade-up">
+                    <span class="badge-dot"></span> Smart Billing for Every Business
+                </div>
+                <h1 data-animate="fade-up" data-delay="100">Your Business,<br><span class="gradient-text">Digitally
+                        Powered</span></h1>
+                <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                    Smart POS & Inventory Management for modern businesses.
+                    Manage billing, stock, customers, and reports — all from your phone.
+                </p>
+                <div class="hero-buttons" data-animate="fade-up" data-delay="300">
+                    <a href="#pricing" class="btn btn-glow">
+                        <span>Get Started </span>
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </a>
+                    <a href="#downloads" class="btn btn-ghost play-store-btn" aria-label="Get Total Bill on Google Play">
+                        <img src="image/playstore-icon.png" alt="Google Play" class="play-store-icon">
+                        <span class="play-store-text"><small>GET IT ON</small><strong>Google Play</strong></span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-up" data-delay="200">
+                <div class="phone-mockup">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="mockup-header">
+                        <img src="logo.svg" alt="Total Bill Logo" class="mockup-header-icon">
+                             <span>Total Bill</span>
+                               </div>
+                        <div class="mockup-stats-row">
+                            <div class="mockup-stat-card">
+                                <span class="mockup-stat-value">₹12,450</span>
+                                <span class="mockup-stat-label">Today's Sales</span>
+                            </div>
+                            <div class="mockup-stat-card">
+                                <span class="mockup-stat-value">23</span>
+                                <span class="mockup-stat-label">Bills</span>
+                            </div>
+                        </div>
+                        <div class="mockup-list">
+                            <div class="mockup-list-item">
+                                <div class="mockup-item-dot"></div>
+                                <div class="mockup-item-lines">
+                                    <div class="mockup-line mockup-line-long"></div>
+                                    <div class="mockup-line mockup-line-short"></div>
+                                </div>
+                                <div class="mockup-item-price">₹45</div>
+                            </div>
+                            <div class="mockup-list-item">
+                                <div class="mockup-item-dot"></div>
+                                <div class="mockup-item-lines">
+                                    <div class="mockup-line mockup-line-long"></div>
+                                    <div class="mockup-line mockup-line-short"></div>
+                                </div>
+                                <div class="mockup-item-price">₹120</div>
+                            </div>
+                            <div class="mockup-list-item">
+                                <div class="mockup-item-dot"></div>
+                                <div class="mockup-item-lines">
+                                    <div class="mockup-line mockup-line-long"></div>
+                                    <div class="mockup-line mockup-line-short"></div>
+                                </div>
+                                <div class="mockup-item-price">₹85</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="14">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Features</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Languages</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Offline</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="proof-items">
+                <div class="proof-item">
+                    <i data-lucide="flag" class="proof-icon"></i>
+                    <span>Made in India</span>
+                </div>
+                <div class="proof-item">
+                    <i data-lucide="wifi-off" class="proof-icon"></i>
+                    <span>No Internet Needed</span>
+                </div>
+                <div class="proof-item">
+                    <i data-lucide="lock" class="proof-icon"></i>
+                    <span>Data Stays on Phone</span>
+                </div>
+                <div class="proof-item">
+                    <i data-lucide="globe" class="proof-icon"></i>
+                    <span>3 Languages</span>
+                </div>
+                <div class="proof-item">
+                    <i data-lucide="zap" class="proof-icon"></i>
+                    <span>Lightning Fast</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Features</span>
+                <h2>Everything Your Store Needs</h2>
+                <p class="subtitle">Powerful tools designed for small business owners, not tech experts</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-animate="fade-up" data-delay="0">
+                    <div class="feature-icon-wrap gradient-1"><i data-lucide="package" class="feature-icon"></i></div>
+                    <h3>Inventory Management</h3>
+                    <p>Track stock levels, manage product variants, set reorder alerts, and handle bulk operations
+                        effortlessly</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="50">
+                    <div class="feature-icon-wrap gradient-2"><i data-lucide="indian-rupee" class="feature-icon"></i>
+                    </div>
+                    <h3>Billing & Payments</h3>
+                    <p>Quick POS billing with Cash, Card & UPI support. Generate receipts and track all transactions</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="100">
+                    <div class="feature-icon-wrap gradient-3"><i data-lucide="users" class="feature-icon"></i></div>
+                    <h3>Customer Management</h3>
+                    <p>Track udhar (credit), purchase history, advance payments, and build lasting customer
+                        relationships</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="150">
+                    <div class="feature-icon-wrap gradient-4"><i data-lucide="bar-chart-3" class="feature-icon"></i>
+                    </div>
+                    <h3>Analytics & Reports</h3>
+                    <p>Daily sales summaries, profit tracking, inventory reports, and product performance analytics</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="200">
+                    <div class="feature-icon-wrap gradient-5"><i data-lucide="printer" class="feature-icon"></i></div>
+                    <h3>Thermal Printing</h3>
+                    <p>Bluetooth thermal printing for bills & receipts. Print professional receipts directly from your compatible Bluetooth thermal printer</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="250">
+                    <div class="feature-icon-wrap gradient-6"><i data-lucide="languages" class="feature-icon"></i></div>
+                    <h3>Multi-Language</h3>
+                    <p>Full support for English, Hindi (हिंदी), and Marathi (मराठी) — switch anytime</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="300">
+                    <div class="feature-icon-wrap gradient-7"><i data-lucide="smartphone" class="feature-icon"></i>
+                    </div>
+                    <h3>100% Offline</h3>
+                    <p>Works completely without internet. Your store data is always available, even in rural areas</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="350">
+                    <div class="feature-icon-wrap gradient-8"><i data-lucide="cloud" class="feature-icon"></i></div>
+                    <h3>Google Drive Backup</h3>
+                    <p>Auto-backup to your Google Drive. Switch phones and restore everything in one tap</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="400">
+                    <div class="feature-icon-wrap gradient-9"><i data-lucide="file-text" class="feature-icon"></i></div>
+                    <h3>PDF Receipts</h3>
+                    <p>Generate professional PDF receipts for every transaction. Share digitally or print anytime</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="450">
+                    <div class="feature-icon-wrap gradient-1"><i data-lucide="scan-barcode" class="feature-icon"></i></div>
+                    <h3>Barcode Scanning</h3>
+                    <p>Scan product barcodes instantly to add items to bills, update stock, and speed up checkout</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="500">
+                    <div class="feature-icon-wrap gradient-2"><i data-lucide="mic" class="feature-icon"></i></div>
+                    <h3>Voice Billing</h3>
+                    <p>Create bills quickly using your voice. Add products and quantities hands-free for faster billing</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="550">
+                    <div class="feature-icon-wrap gradient-3"><i data-lucide="users-round" class="feature-icon"></i></div>
+                    <h3>Multi Staff / User Accounts</h3>
+                    <p>Create separate user accounts for staff members and manage access securely from one store account</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="600">
+                    <div class="feature-icon-wrap gradient-4"><i data-lucide="book-open" class="feature-icon"></i></div>
+                    <h3>Ledger</h3>
+                    <p>Manage customer credit and payment records, track outstanding balances, and keep your ledger organized</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" data-delay="650">
+                    <div class="feature-icon-wrap gradient-5"><i data-lucide="message-circle" class="feature-icon"></i></div>
+                    <h3>WhatsApp Bill Sharing</h3>
+                    <p>Share bills and receipts instantly with customers on WhatsApp for quick, convenient digital delivery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">How It Works</span>
+                <h2>Start in 3 Easy Steps</h2>
+                <p class="subtitle">Get your store digital in under 5 minutes</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-animate="fade-up" data-delay="0">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Download & Install</h3>
+                        <p>Download Total Bill from Google Play and install it on your Android phone</p>
+                    </div>
+                </div>
+                <div class="step-connector" aria-hidden="true"></div>
+                <div class="step-card" data-animate="fade-up" data-delay="200">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Add Your Products</h3>
+                        <p>Add products with details such as product name, selling price, MRP, and barcode</p>
+                    </div>
+                </div>
+                <div class="step-connector" aria-hidden="true"></div>
+                <div class="step-card" data-animate="fade-up" data-delay="400">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Get Subscription & Start Billing</h3>
+                        <p>Choose a subscription plan, unlock premium features, and start billing, tracking stock, and managing customers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Pricing</span>
+                <h2>Choose Your Plan</h2>
+                <p class="subtitle">Flexible plans for every store. Choose monthly or yearly billing.</p>
+            </div>
+            <div class="billing-toggle" role="group" aria-label="Choose billing period">
+                <button type="button" class="billing-option" data-period="yearly" aria-pressed="false">Annually <span class="save-badge">SAVE 30%</span></button>
+                <button type="button" class="billing-option active" data-period="monthly" aria-pressed="true">Monthly</button>
+            </div>
+            <div class="pricing-grid subscription-grid">
+                <div class="pricing-card plan-card" data-animate="fade-up" data-delay="0">
+                    <div class="pricing-badge">FREE</div>
+                    <div class="pricing-amount"><span class="currency">₹</span><span class="price">0</span></div>
+                    <p class="pricing-period">forever</p>
+                    <a href="https://wa.me/919371827680?text=Hi%20Total%20Bill%20team%2C%20I%20am%20interested%20in%20the%20Free%20plan.%20Please%20share%20more%20details." class="btn btn-outline btn-full contact-sales-btn" target="_blank" rel="noopener noreferrer"><span>Contact Sales</span></a>
+                    <p class="plan-summary">100 Bills Sandbox</p>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 100 lifetime bills sandbox<i data-lucide="file-text" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Add up to 100 inventory items<i data-lucide="shopping-cart" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> 10 thermal prints per month<i data-lucide="printer" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> 10 PDF invoices per month<i data-lucide="file-down" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Basic customer ledger (Udhar)<i data-lucide="book-open" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Single operating device<i data-lucide="smartphone" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Built-in POS calculator & history<i data-lucide="calculator" class="plan-feature-icon" aria-hidden="true"></i></li>
+                    </ul>
+                </div>
+                <div class="pricing-card pricing-featured plan-card" data-animate="fade-up" data-delay="100">
+                    <div class="pricing-popular">POPULAR</div>
+                    <div class="pricing-badge">PREMIUM</div>
+                    <div class="pricing-amount"><span class="currency">₹</span><span class="price" data-yearly="4,999" data-monthly="599">599</span></div>
+                    <p class="pricing-period" data-yearly="per year" data-monthly="per month">per month</p>
+                    <a href="https://wa.me/919371827680?text=Hi%20Total%20Bill%20team%2C%20I%20am%20interested%20in%20the%20Premium%20plan.%20Please%20share%20more%20details." class="btn btn-outline btn-full contact-sales-btn" target="_blank" rel="noopener noreferrer"><span>Contact Sales</span></a>
+                    <p class="plan-summary" data-yearly="Only ₹416/mo" data-monthly="50+ Features">50+ Features</p>
+                    <ul class="pricing-features expandable-features" data-visible-count="7">
+                        <li><span class="check">✓</span> Unlimited bills<i data-lucide="file-text" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Unlimited inventory<i data-lucide="shopping-cart" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Up to 3 staff devices<i data-lucide="smartphone" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Real-time multi-device cloud sync<i data-lucide="smartphone" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Fast camera barcode scanning<i data-lucide="scan" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Voice billing in your language<i data-lucide="mic" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Unlimited thermal printing<i data-lucide="printer" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Unlimited PDF invoices & bills<i data-lucide="file-text" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Complete ledger with WhatsApp reminders<i data-lucide="book-open" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> WhatsApp digital invoice sharing<i data-lucide="mic" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Deep analytics & sales reports<i data-lucide="chart-no-axes-combined" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Low stock inventory alerts<i data-lucide="shopping-cart" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Google Drive backup & restore<i data-lucide="database" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Cash, UPI & card payment tracking<i data-lucide="credit-card" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Priority customer support<i data-lucide="headphones" class="plan-feature-icon" aria-hidden="true"></i></li>
+                    </ul>
+                    <button type="button" class="features-toggle" aria-expanded="false">+ More features</button>
+                </div>
+                <div class="pricing-card plan-card" data-animate="fade-up" data-delay="200">
+                    <div class="pricing-badge">LITE</div>
+                    <div class="pricing-amount"><span class="currency">₹</span><span class="price" data-yearly="3,599" data-monthly="399">399</span></div>
+                    <p class="pricing-period" data-yearly="per year" data-monthly="per month">per month</p>
+                    <a href="https://wa.me/919371827680?text=Hi%20Total%20Bill%20team%2C%20I%20am%20interested%20in%20the%20Lite%20plan.%20Please%20share%20more%20details." class="btn btn-outline btn-full contact-sales-btn" target="_blank" rel="noopener noreferrer"><span>Contact Sales</span></a>
+                    <p class="plan-summary" data-yearly="Only ₹300/mo" data-monthly="30+ Features">30+ Features</p>
+                    <ul class="pricing-features expandable-features" data-visible-count="7">
+                        <li><span class="check">✓</span> 150 bills per month<i data-lucide="file-text" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Unlimited inventory<i data-lucide="shopping-cart" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> 20 thermal prints per month<i data-lucide="printer" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Unlimited PDF invoices<i data-lucide="file-down" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Google Drive backup & restore<i data-lucide="database" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Basic customer ledger (Udhar)<i data-lucide="book-open" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> WhatsApp digital invoice sharing<i data-lucide="mic" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Cash, UPI & card payment tracking<i data-lucide="credit-card" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Daily sales summary reports<i data-lucide="chart-column" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> Single operating device<i data-lucide="smartphone" class="plan-feature-icon" aria-hidden="true"></i></li>
+                        <li><span class="check">✓</span> 100% offline billing capability<i data-lucide="wifi-off" class="plan-feature-icon" aria-hidden="true"></i></li>
+                    </ul>
+                    <button type="button" class="features-toggle" aria-expanded="false">+ More features</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Downloads Section -->
+    <section id="downloads" class="downloads">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Get the App</span>
+                <h2>Download Total Bill</h2>
+                <p class="subtitle">Download Total Bill from Google Play and choose the monthly or annual plan that suits your business.</p>
+            </div>
+            <div class="download-container" data-animate="fade-up">
+                <div class="payment-box" id="paymentBox">
+                    <div class="payment-icon"><i data-lucide="smartphone" class="payment-lucide-icon"></i></div>
+                    <h3>Get Total Bill from Google Play</h3>
+                    <p>Install Total Bill from Google Play, then choose the Free, Lite, or Premium plan that suits your needs.</p>
+                    <div class="payment-price">
+                        <span class="payment-currency">₹</span>
+                        <span class="payment-amount">399</span>
+                        <span class="payment-label">Lite / month</span>
+                    </div>
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <i data-lucide="badge-check" class="method-icon"></i>
+                            <div>
+                                <strong>Lite — ₹399 / month</strong>
+                                <p>Essential billing, inventory and customer management for a single user.</p>
+                            </div>
+                        </div>
+                        <div class="payment-method">
+                            <i data-lucide="crown" class="method-icon"></i>
+                            <div>
+                                <strong>Premium — ₹599 / month</strong>
+                                <p>Unlimited billing plus barcode, voice, staff accounts, backup and advanced tools.</p>
+                            </div>
+                        </div>
+                        <div class="payment-method">
+                            <i data-lucide="wifi-off" class="method-icon"></i>
+                            <div>
+                                <strong>Offline-first</strong>
+                                <p>Core billing and store operations work offline after subscription activation.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#pricing" class="btn btn-glow btn-full btn-large">
+                        <span>View Subscription Plans</span>
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </a>
+                    <div class="payment-trust">
+                        <span><i data-lucide="shield-check" class="trust-icon"></i> Secure Subscription</span>
+                        <span><i data-lucide="zap" class="trust-icon"></i> Quick Activation</span>
+                        <span><i data-lucide="wifi-off" class="trust-icon"></i> Offline-first App</span>
+                    </div>
+                </div>
+                <div id="releases-list" class="releases-list" style="display: none;">
+                    <div class="loading">
+                        <div class="spinner"></div><span>Loading releases...</span>
+                    </div>
+                </div>
+            </div>
+            <div class="system-requirements" data-animate="fade-up">
+                <h3><i data-lucide="clipboard-list" class="inline-icon"></i> System Requirements</h3>
+                <ul>
+                    <li>Android 7.0+ (API 24+)</li>
+                    <li>2GB RAM minimum (4GB recommended)</li>
+                    <li>50MB free storage</li>
+                    <li>Optional: Bluetooth thermal printer</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is Total Bill subscription-based?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Total Bill offers a free plan, plus Lite and Premium subscriptions. Choose monthly billing or save with annual billing: Lite is ₹399/month or ₹3,599/year, and Premium is ₹599/month or ₹4,999/year.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How do I get Total Bill?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Download Total Bill from Google Play, install it on your Android phone, and activate your selected annual subscription.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Does the app need internet to work?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Total Bill is offline-first. Core billing, inventory and customer operations can work without internet. Internet is required when activating or verifying the subscription and for cloud features such as Google Drive backup.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What is included in Premium?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Premium includes unlimited bills, barcode scanning, voice billing, multiple staff/user accounts, Google Drive backup & sync, Bluetooth thermal printing, WhatsApp bill sharing, advanced ledger tools, analytics & reports, and low-stock alerts.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What languages are supported?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Total Bill supports English, Hindi (हिंदी), and Marathi (मराठी).</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>I need help. How do I get support?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>For support, contact <strong>Total Bill</strong> at <a href="mailto:totalbillapp@gmail.com">totalbillapp@gmail.com</a>. We are happy to help with setup, subscriptions, and app-related questions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support & Product Information -->
+    <section id="credits" class="credits">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Support</span>
+                <h2>We're Here to Help</h2>
+                <p class="subtitle">Get assistance with Total Bill, subscriptions, billing, and app setup.</p>
+            </div>
+            <div class="credits-grid">
+                <div class="credit-card" data-animate="fade-up" data-delay="0">
+                    <div class="credit-icon"><i data-lucide="headphones"></i></div>
+                    <h3>Contact for Support</h3>
+                    <p><strong>Total Bill</strong></p>
+                    <p>Support for Total Bill users and business owners.</p>
+                    <div class="credit-links">
+                        <a href="mailto:totalbillapp@gmail.com">totalbillapp@gmail.com</a>
+                    </div>
+                </div>
+                <div class="credit-card" data-animate="fade-up" data-delay="100">
+                    <div class="credit-icon"><i data-lucide="shield-check"></i></div>
+                    <h3>Built for Businesses</h3>
+                    <p>Simple billing, inventory, customer management, and reports designed for everyday business use.</p>
+                </div>
+                <div class="credit-card" data-animate="fade-up" data-delay="200">
+                    <div class="credit-icon"><i data-lucide="smartphone"></i></div>
+                    <h3>Made for India</h3>
+                    <p>Offline-first billing with English, Hindi, and Marathi language support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-brand">
+                    <div class="footer-logo"><img src="logo.svg" alt="Total Bill app icon" class="footer-logo-icon"> Total Bill</div>
+                    <p>A simple, offline-first POS & inventory app for small businesses.</p>
+                    <div class="footer-social">
+                        <a href="https://youtube.com/@totalbill?si=WqD_sZQ-FTDlA6ii" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer">
+                            <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/totalbillofficial?cplk=bm55bWpzN3hjeGFk" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#downloads">Download</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://totalbill.vercel.app/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+                        <li><a href="mailto:totalbillapp@gmail.com">Contact Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section footer-plans">
+                    <h4>Plans</h4>
+                    <p>Free — ₹0 forever</p>
+                    <p>Lite — ₹399/month or ₹3,599/year</p>
+                    <p>Premium — ₹599/month or ₹4,999/year</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Total Bill. All rights reserved.</p>
+                <p class="footer-made-with">Made with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="js/download.js"></script>
+    <script>
+        // Expand or collapse the full feature lists without hiding features permanently.
+        document.querySelectorAll('.features-toggle').forEach(function (button) {
+            const list = button.previousElementSibling;
+            if (!list || !list.classList.contains('expandable-features')) return;
+            const items = Array.from(list.querySelectorAll('li'));
+            const visibleCount = Number(list.dataset.visibleCount || 7);
+            items.forEach(function (item, index) {
+                if (index >= visibleCount) item.classList.add('feature-extra');
+            });
+            button.addEventListener('click', function () {
+                const expanded = button.getAttribute('aria-expanded') === 'true';
+                button.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+                button.textContent = expanded ? '+ More features' : '− Show fewer features';
+                items.forEach(function (item, index) {
+                    if (index >= visibleCount) item.classList.toggle('feature-hidden', expanded);
+                });
+            });
+            items.forEach(function (item, index) {
+                if (index >= visibleCount) item.classList.add('feature-hidden');
+            });
+        });
+        (function () {
+            const options = document.querySelectorAll('.billing-option');
+            const dynamicItems = document.querySelectorAll('[data-yearly][data-monthly]');
+            options.forEach(function (option) {
+                option.addEventListener('click', function () {
+                    const period = option.dataset.period;
+                    options.forEach(function (item) {
+                        const active = item === option;
+                        item.classList.toggle('active', active);
+                        item.setAttribute('aria-pressed', active ? 'true' : 'false');
+                    });
+                    dynamicItems.forEach(function (item) {
+                        item.textContent = item.dataset[period];
+                    });
+                });
+            });
+        })();
+    </script>
+
+</body>
+
+</html>
