@@ -2404,3 +2404,38 @@ h2 {
   .subscription-grid > .plan-card:nth-child(2) { order: 2 !important; }
   .subscription-grid > .plan-card:nth-child(3) { order: 3 !important; }
 }
+
+
+/* Final fix: phones using "Desktop site" must still show full-width pricing cards. */
+@media (hover: none) and (pointer: coarse) {
+  .subscription-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 460px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    gap: 20px !important;
+    align-items: stretch !important;
+  }
+  .subscription-grid > .plan-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    box-sizing: border-box !important;
+  }
+  .subscription-grid .pricing-features,
+  .subscription-grid .pricing-features li {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+  .subscription-grid .pricing-features li {
+    grid-template-columns: 16px minmax(0, 1fr) 16px !important;
+    column-gap: 10px !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+  }
+  .subscription-grid .pricing-features li > * { min-width: 0 !important; }
+}
